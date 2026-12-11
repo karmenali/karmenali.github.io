@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ChronoLine</title>
+  <meta name="description" content="Official Privacy Policy for ChronoLine (com.chronoline.chronoline) — 100% offline, ad-free personal timeline application.">
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171b22;
+      --surface-alt: #1d232d;
+      --border: #2a3240;
+      --text: #f3f5f9;
+      --muted: #9aa5b8;
+      --accent: #60a5fa;
+      --highlight-bg: rgba(34, 197, 94, 0.1);
+      --highlight-border: rgba(34, 197, 94, 0.35);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 28px 16px 56px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 26px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .topbar a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .topbar a:hover { text-decoration: underline; }
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.6rem, 4vw, 2.05rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0 0 22px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .callout {
+      background: var(--highlight-bg);
+      border: 1px solid var(--highlight-border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 1.15rem;
+      color: #ffffff;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p {
+      margin: 8px 0 12px;
+      color: #d6dde8;
+      font-size: 0.96rem;
+    }
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 20px;
+      color: #d6dde8;
+      font-size: 0.96rem;
+    }
+    li { margin-bottom: 8px; }
+    strong { color: #ffffff; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: #bfdbfe;
+    }
+    a {
+      color: var(--accent);
+      word-break: break-word;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="topbar">
+      <a href="./index.html">&larr; ChronoLine Home</a>
+      <span>Package ID: <code>com.chronoline.chronoline</code></span>
+    </div>
+
+    <h1>Privacy Policy for ChronoLine</h1>
+    <p class="meta"><strong>Effective Date:</strong> December 11, 2026 &middot; <strong>Application:</strong> ChronoLine (<code>com.chronoline.chronoline</code>)</p>
+
+    <div class="callout">
+      <strong>Privacy Summary:</strong> ChronoLine is <strong>100% offline and ad-free</strong>. We do not operate backend servers, collect personal data, embed analytics/tracking SDKs, or display advertisements. Every timeline record stays strictly on your device.
+    </div>
+
+    <h2>1. 100% Offline Architecture &amp; Local Data Storage</h2>
+    <p>
+      ChronoLine is designed as a private, offline-first personal productivity workspace. All data you create or import inside the app — including timeline entries, reminders, rich notes, photo and voice attachments, persistent to-do checklists, and personal income/expense records — is stored exclusively in your device's local private application storage (an on-device SQLite database and app-private media folder).
+    </p>
+    <ul>
+      <li><strong>No Developer Servers:</strong> ChronoLine does not transmit, upload, sync, or sell your personal records to any developer-controlled server or third-party cloud.</li>
+      <li><strong>No Ads &amp; No Tracking SDKs:</strong> ChronoLine contains zero advertising networks, zero behavioral telemetry, and zero third-party analytics SDKs.</li>
+      <li><strong>System Backup Hardening:</strong> Android OS cloud auto-backup and unintended device-to-device data extraction are disabled (<code>android:allowBackup="false"</code> and strict extraction rules) so your private records cannot leave your device without your explicit action.</li>
+    </ul>
+
+    <h2>2. Password-Protected Encrypted Backups</h2>
+    <p>
+      ChronoLine allows you to optionally export your local workspace as a portable <code>.chronoline</code> backup archive for safekeeping or device migration:
+    </p>
+    <ul>
+      <li><strong>On-Device Encryption:</strong> Backup archives are encrypted locally on your device using <strong>Argon2id</strong> key derivation and <strong>AES-256-GCM</strong> authenticated encryption before leaving the app.</li>
+      <li><strong>User-Controlled Destination:</strong> Backups are never uploaded automatically. They are shared or saved only when you initiate an export and solely to the file manager, local folder, or external destination you explicitly select.</li>
+      <li><strong>Zero Password Recovery:</strong> Because your backup passphrase never leaves your device, the developer cannot view, reset, or recover your backup password.</li>
+    </ul>
+
+    <h2>3. Device Permissions &amp; Why They Are Requested</h2>
+    <p>
+      ChronoLine requests runtime permissions strictly when you use the corresponding local feature:
+    </p>
+    <ul>
+      <li><strong>Camera &amp; Photo Library:</strong> Used only when you choose to take or attach photos inside your local notes. Before saving locally, EXIF/GPS location metadata is stripped so image files inside app storage do not retain hidden location tags.</li>
+      <li><strong>Microphone (Audio Recording):</strong> Used only when you actively record a voice note inside the note editor. Recordings remain strictly on your device.</li>
+      <li><strong>Biometric Authentication / Device Credentials:</strong> Used only if you opt in to ChronoLine's on-device App Lock feature. Authentication is verified by the Android system hardware keystore; ChronoLine never sees, accesses, or stores fingerprint or facial biometric data.</li>
+      <li><strong>Notifications &amp; Alarms:</strong> Used locally on your device to trigger scheduled reminders and persistent checklist alerts on time.</li>
+    </ul>
+
+    <h2>4. In-App Purchases (Google Play Billing)</h2>
+    <p>
+      ChronoLine includes a full-featured 7-day free trial tracked locally in Android Keystore, after which you may optionally purchase a one-time Lifetime Pro unlock (<code>chronoline_lifetime_pro</code>).
+    </p>
+    <ul>
+      <li><strong>Handled Exclusively by Google Play:</strong> All payment processing, purchase verification, and purchase restoration are performed directly by <strong>Google Play Billing</strong>.</li>
+      <li><strong>No Access to Payment Details:</strong> The developer never receives, processes, or stores credit card numbers, billing addresses, or financial account credentials.</li>
+    </ul>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because all data resides solely on your device, you have full control over retention and deletion at all times. You may delete individual reminders, notes, attachments, checklists, or financial entries inside ChronoLine at any time, or uninstall the app to permanently remove all local app data (excluding any backup files you separately exported to external storage).
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      ChronoLine does not knowingly collect personal information from anyone, including children under the age of 13 (or applicable minimum digital consent age), because the application collects no personal data and operates offline.
+    </p>
+
+    <h2>7. Changes to This Privacy Policy</h2>
+    <p>
+      If ChronoLine introduces features that change how information is handled, this Privacy Policy will be updated on this page with an updated effective date prior to release.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have questions, privacy inquiries, or support requests regarding ChronoLine, please contact the developer at:<br>
+      <strong>Email:</strong> <a href="mailto:support@akmobilegames.com">support@akmobilegames.com</a>
+    </p>
+
+    <footer>
+      ChronoLine (<code>com.chronoline.chronoline</code>) &middot; Privacy Policy URL: <code>https://karmenali.github.io/chronoline/privacy-policy.html</code>
+    </footer>
+  </main>
+</body>
+</html>

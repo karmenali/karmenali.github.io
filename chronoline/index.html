@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChronoLine — 100% Offline Personal Timeline</title>
+  <meta name="description" content="ChronoLine (com.chronoline.chronoline) — 100% offline, ad-free personal timeline for reminders, rich notes, persistent to-dos, and personal finance.">
+  <style>
+    :root {
+      --bg: #0f1115;
+      --surface: #171b22;
+      --surface-soft: #1e242e;
+      --border: #2a3240;
+      --text: #f3f5f9;
+      --muted: #9aa5b8;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.14);
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, rgba(59, 130, 246, 0.12), transparent 55%), var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px 56px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: #93c5fd;
+      background: var(--accent-soft);
+      border: 1px solid rgba(59, 130, 246, 0.35);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.7rem, 4vw, 2.2rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .feature {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .feature strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.95rem;
+      color: #ffffff;
+    }
+    .feature span {
+      display: block;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      text-decoration: none;
+      transition: opacity 0.15s ease;
+    }
+    .btn:hover { opacity: 0.9; }
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 20px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+      color: #bfdbfe;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <span class="badge">100% Offline &amp; Ad-Free</span>
+      <h1>ChronoLine</h1>
+      <p class="subtitle">
+        A private, local-first vertical timeline for reminders, photo &amp; voice notes, persistent checklists, and personal finance tracking.
+      </p>
+
+      <div class="grid">
+        <div class="feature">
+          <strong>Private by Design</strong>
+          <span>Zero telemetry, zero ads, and zero external servers. All entries stay on your device.</span>
+        </div>
+        <div class="feature">
+          <strong>Encrypted Backups</strong>
+          <span>Export optional <code>.chronoline</code> archives encrypted on-device with Argon2id + AES-256-GCM.</span>
+        </div>
+        <div class="feature">
+          <strong>Hardware App Lock</strong>
+          <span>Optional biometric or device PIN protection keeps your workspace private.</span>
+        </div>
+        <div class="feature">
+          <strong>No Subscriptions</strong>
+          <span>Full-featured 7-day trial followed by an optional one-time Lifetime Pro upgrade via Google Play.</span>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="./privacy-policy.html">Read Privacy Policy</a>
+        <a class="btn btn-secondary" href="mailto:support@akmobilegames.com">Contact Support</a>
+      </div>
+    </section>
+
+    <footer>
+      <span>Package: <code>com.chronoline.chronoline</code></span>
+      <span>&copy; 2026 ChronoLine</span>
+    </footer>
+  </main>
+</body>
+</html>
